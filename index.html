@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Бидний 2 жилийн ой ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background -->
+<div class="background"></div>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- ==========================
+      ЭХЛЭХ ДЭЛГЭЦ
+=========================== -->
+<div id="startScreen" class="screen">
+
+    <div class="card">
+
+        <h1>ready yuu</h1>
+
+        <p>
+            ontsgoi zuil suuldn bgaaa
+            <br><br>
+            ghde ehled
+            <br>
+            enig dawah hergte
+        </p>
+
+        <button id="startButton">
+            ehlii
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+      ТООЛОЛ
+=========================== -->
+<div id="countdown" class="hidden">
+    3
+</div>
+
+<!-- ==========================
+      ОНООНЫ САМБАР
+=========================== -->
+<div id="scoreBoard">
+
+    <div class="title">
+        mini love game 
+    </div>
+
+    <div class="score">
+        score
+        <span id="score">
+            0
+        </span>
+        /20
+    </div>
+
+</div>
+
+<!-- ==========================
+      ТОГЛООМ
+=========================== -->
+<div id="gameContainer">
+
+    <canvas
+        id="gameCanvas"
+        width="1100"
+        height="650">
+    </canvas>
+
+</div>
+
+<!-- ==========================
+      ЯЛАХ / ЯЛАГДАХ ДЭЛГЭЦ
+=========================== -->
+<div id="endScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h1 id="endTitle">
+             ylclashd mundgen
+        </h1>
+
+        <p id="endMessage">
+        </p>
+
+        <button id="endButton">
+            dragih n
+        </button>
+
+    </div>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
